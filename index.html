@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DRG's Reading Portfolio</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">DRG's Library</a>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#portfolio" class="nav-link">Portfolio</a>
+                <a href="#stats" class="nav-link">Stats</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Hi, I'm <span class="highlight">DRG</span>
+                </h1>
+                <p class="hero-subtitle">FULL TIME READER</p>
+                <p class="hero-description">
+                    Welcome to my reading portfolio! Here you'll find my favorite books, manhwas, and novels 
+                    with detailed ratings and reviews from my reading journey.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#portfolio" class="btn btn-primary">
+                        <i class="fas fa-book"></i>
+                        View My Collection
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-books">
+                    <i class="fas fa-book"></i>
+                    <i class="fas fa-book-open"></i>
+                    <i class="fas fa-bookmark"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">My Reading Portfolio</h2>
+            <p class="section-subtitle">A curated collection of my favorite reads with personal ratings</p>
+            
+            <div class="books-grid">
+                <!-- Book 1: ORV -->
+                <div class="book-card" data-rating="9.5">
+                    <div class="book-cover">
+                        <div class="book-spine"></div>
+                        <div class="book-front">
+                            <img src="orv.png" alt="ORV Cover" class="book-image">
+                            <div class="book-overlay">
+                                <h3>ORV</h3>
+                                <p>Omniscient Reader's Viewpoint</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="book-info">
+                        <h4>Omniscient Reader's Viewpoint</h4>
+                        <div class="rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="rating-number">9.5/10</span>
+                        </div>
+                        <p class="book-type">Manhwa</p>
+                        <a href="https://mangafire.to/manga/jeonjijeok-dokja-sijeomm.5k9q" class="read-link" target="_blank">
+                            <i class="fas fa-external-link-alt"></i> Read Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Book 2: TBATE -->
+                <div class="book-card" data-rating="9.2">
+                    <div class="book-cover">
+                        <div class="book-spine"></div>
+                        <div class="book-front">
+                            <img src="tbate.png" alt="TBATE Cover" class="book-image">
+                            <div class="book-overlay">
+                                <h3>TBATE</h3>
+                                <p>The Beginning After The End</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="book-info">
+                        <h4>The Beginning After The End</h4>
+                        <div class="rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="rating-number">9.2/10</span>
+                        </div>
+                        <p class="book-type">Manhwa</p>
+                        <a href="https://mangafire.to/manga/the-beginning-after-the-endd.6v55p" class="read-link" target="_blank">
+                            <i class="fas fa-external-link-alt"></i> Read Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Book 3: The World After The Fall -->
+                <div class="book-card" data-rating="9.2">
+                    <div class="book-cover">
+                        <div class="book-spine"></div>
+                        <div class="book-front">
+                            <img src="theworldafterfall.png" alt="The World After The Fall Cover" class="book-image">
+                            <div class="book-overlay">
+                                <h3>TWATF</h3>
+                                <p>The World After The Fall</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="book-info">
+                        <h4>The World After The Fall</h4>
+                        <div class="rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="rating-number">9.2/10</span>
+                        </div>
+                        <p class="book-type">Manhwa</p>
+                        <a href="https://mangafire.to/manga/the-world-after-the-falll.zllnm" class="read-link" target="_blank">
+                            <i class="fas fa-external-link-alt"></i> Read Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Book 4: Myst Might Mayhem -->
+                <div class="book-card" data-rating="8.9">
+                    <div class="book-cover">
+                        <div class="book-spine"></div>
+                        <div class="book-front">
+                            <img src="mmm.png" alt="Myst Might Mayhem Cover" class="book-image">
+                            <div class="book-overlay">
+                                <h3>MMM</h3>
+                                <p>Myst, Might, Mayhem</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="book-info">
+                        <h4>Myst, Might, Mayhem</h4>
+                        <div class="rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="rating-number">8.9/10</span>
+                        </div>
+                        <p class="book-type">Manhwa</p>
+                        <a href="https://mangafire.to/manga/the-chaotic-god-of-extraordinary-strengthh.np7nj" class="read-link" target="_blank">
+                            <i class="fas fa-external-link-alt"></i> Read Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Book 5: The Fragrant Flower Blooms with Dignity -->
+                <div class="book-card" data-rating="9.5">
+                    <div class="book-cover">
+                        <div class="book-spine"></div>
+                        <div class="book-front">
+                            <img src="FRAGRANTFLOWERBLOOMSWITHDIGNITY.png" alt="The Fragrant Flower Blooms with Dignity Cover" class="book-image">
+                            <div class="book-overlay">
+                                <h3>FFBD</h3>
+                                <p>The Fragrant Flower Blooms with Dignity</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="book-info">
+                        <h4>The Fragrant Flower Blooms with Dignity</h4>
+                        <div class="rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="rating-number">9.5/10</span>
+                        </div>
+                        <p class="book-type">Manga</p>
+                        <a href="https://mangafire.to/manga/the-fragrant-flower-blooms-with-dignityy.zlw6m" class="read-link" target="_blank">
+                            <i class="fas fa-external-link-alt"></i> Read Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section id="stats" class="stats">
+        <div class="container">
+            <h2 class="section-title">Reading Statistics</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">Books Read</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="stat-number">9.26</div>
+                    <div class="stat-label">Average Rating</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <div class="stat-number">2</div>
+                    <div class="stat-label">9.5+ Rated</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Recommended</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 DRG's Reading Portfolio. Made with <i class="fas fa-heart"></i> for fellow readers.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
